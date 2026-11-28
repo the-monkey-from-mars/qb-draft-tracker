@@ -3721,7 +3721,7 @@
    "winner": "TT13"
   }
  ],
- "generated_at": "2026-11-27T20:01+00:00",
+ "generated_at": "2026-11-28T18:59+00:00",
  "managers": [
   "Matt",
   "TT13"
@@ -28533,14 +28533,14 @@
         null
        ],
        "wins": 8,
-       "losses": 2,
+       "losses": 3,
        "ties": 0,
        "playoff_wins": 0,
        "sb_wins": 0,
        "byes": 0,
        "missed_games": 0,
        "goff_rule": 0,
-       "win_pct": 0.8,
+       "win_pct": 0.727,
        "halved": false,
        "reg_points": 8,
        "post_points": 0,
@@ -28697,6 +28697,21 @@
          "opp_qb": "Fernando Mendoza",
          "opp_att": 37,
          "res": "W"
+        },
+        {
+         "wk": 12,
+         "type": "REG",
+         "opp": "PIT",
+         "gid": "2026_12_DEN_PIT",
+         "date": "2026-11-27",
+         "home": false,
+         "team": "DEN",
+         "score": "5-27",
+         "att": 40,
+         "opp_qb_id": "00-0034771",
+         "opp_qb": "Mason Rudolph",
+         "opp_att": 15,
+         "res": "L"
         }
        ]
       }
