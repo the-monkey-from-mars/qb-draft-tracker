@@ -3721,14 +3721,14 @@
    "winner": "TT13"
   }
  ],
- "generated_at": "2026-11-28T18:59+00:00",
+ "generated_at": "2026-12-01T00:09+00:00",
  "managers": [
   "Matt",
   "TT13"
  ],
  "lifetime_points": {
   "Matt": 472,
-  "TT13": 450.5
+  "TT13": 451.5
  },
  "season_wins": {
   "Matt": 2,
@@ -27852,7 +27852,7 @@
        "playoff_wins": 0,
        "sb_wins": 0,
        "byes": 0,
-       "missed_games": 0,
+       "missed_games": 1,
        "goff_rule": 0,
        "win_pct": 0.9,
        "halved": false,
@@ -28011,6 +28011,17 @@
          "opp_qb": "Kirk Cousins",
          "opp_att": 38,
          "res": "W"
+        },
+        {
+         "wk": 12,
+         "type": "REG",
+         "opp": "SEA",
+         "gid": "2026_12_SEA_SF",
+         "date": "2026-11-29",
+         "home": true,
+         "team": "SF",
+         "score": "20-17",
+         "res": "DNP"
         }
        ]
       },
@@ -28028,7 +28039,7 @@
        "playoff_wins": 0,
        "sb_wins": 0,
        "byes": 0,
-       "missed_games": 0,
+       "missed_games": 1,
        "goff_rule": 1,
        "win_pct": 0.556,
        "halved": false,
@@ -28190,6 +28201,17 @@
          "outcome": "L",
          "credited": "Tommy DeVito",
          "credited_att": 24
+        },
+        {
+         "wk": 12,
+         "type": "REG",
+         "opp": "LAC",
+         "gid": "2026_12_NE_LAC",
+         "date": "2026-11-29",
+         "home": false,
+         "team": "NE",
+         "score": "35-10",
+         "res": "DNP"
         }
        ]
       },
@@ -28718,7 +28740,7 @@
      ]
     },
     "TT13": {
-     "points": 34,
+     "points": 35,
      "roster": [
       {
        "name": "Patrick Mahomes",
@@ -28925,7 +28947,7 @@
        "playoff_wins": 0,
        "sb_wins": 0,
        "byes": 0,
-       "missed_games": 6,
+       "missed_games": 7,
        "goff_rule": 1,
        "win_pct": 0.75,
        "halved": false,
@@ -29078,6 +29100,17 @@
          "team": "BAL",
          "score": "33-35",
          "res": "DNP"
+        },
+        {
+         "wk": 12,
+         "type": "REG",
+         "opp": "HOU",
+         "gid": "2026_12_BAL_HOU",
+         "date": "2026-11-29",
+         "home": false,
+         "team": "BAL",
+         "score": "23-26",
+         "res": "DNP"
         }
        ]
       },
@@ -29089,7 +29122,7 @@
         1,
         null
        ],
-       "wins": 7,
+       "wins": 8,
        "losses": 3,
        "ties": 0,
        "playoff_wins": 0,
@@ -29097,11 +29130,11 @@
        "byes": 0,
        "missed_games": 0,
        "goff_rule": 0,
-       "win_pct": 0.7,
+       "win_pct": 0.727,
        "halved": false,
-       "reg_points": 7,
+       "reg_points": 8,
        "post_points": 0,
-       "points": 7,
+       "points": 8,
        "subbed_out_after": null,
        "subbed_in_week": null,
        "games": [
@@ -29254,6 +29287,21 @@
          "opp_qb": "Jayden Daniels",
          "opp_att": 35,
          "res": "L"
+        },
+        {
+         "wk": 12,
+         "type": "REG",
+         "opp": "NO",
+         "gid": "2026_12_NO_CIN",
+         "date": "2026-11-29",
+         "home": true,
+         "team": "CIN",
+         "score": "19-9",
+         "att": 19,
+         "opp_qb_id": "00-0040743",
+         "opp_qb": "Tyler Shough",
+         "opp_att": 38,
+         "res": "W"
         }
        ]
       },
@@ -29450,7 +29498,7 @@
        "playoff_wins": 0,
        "sb_wins": 0,
        "byes": 0,
-       "missed_games": 0,
+       "missed_games": 1,
        "goff_rule": 0,
        "win_pct": 0.1,
        "halved": true,
@@ -29609,6 +29657,17 @@
          "opp_qb": "Geno Smith",
          "opp_att": 21,
          "res": "L"
+        },
+        {
+         "wk": 12,
+         "type": "REG",
+         "opp": "NE",
+         "gid": "2026_12_NE_LAC",
+         "date": "2026-11-29",
+         "home": true,
+         "team": "LAC",
+         "score": "10-35",
+         "res": "DNP"
         }
        ]
       },
@@ -29620,7 +29679,7 @@
         1,
         null
        ],
-       "wins": 4,
+       "wins": 5,
        "losses": 6,
        "ties": 0,
        "playoff_wins": 0,
@@ -29628,7 +29687,7 @@
        "byes": 0,
        "missed_games": 0,
        "goff_rule": 0,
-       "win_pct": 0.4,
+       "win_pct": 0.455,
        "halved": true,
        "reg_points": 2,
        "post_points": 0,
@@ -29783,6 +29842,21 @@
          "att": 27,
          "opp_qb_id": "00-0035710",
          "opp_qb": "Daniel Jones",
+         "opp_att": 27,
+         "res": "W"
+        },
+        {
+         "wk": 12,
+         "type": "REG",
+         "opp": "BAL",
+         "gid": "2026_12_BAL_HOU",
+         "date": "2026-11-29",
+         "home": true,
+         "team": "HOU",
+         "score": "26-23",
+         "att": 42,
+         "opp_qb_id": "00-0033119",
+         "opp_qb": "Jacoby Brissett",
          "opp_att": 27,
          "res": "W"
         }
@@ -29988,14 +30062,14 @@
         null
        ],
        "wins": 2,
-       "losses": 4,
+       "losses": 5,
        "ties": 0,
        "playoff_wins": 0,
        "sb_wins": 0,
        "byes": 0,
        "missed_games": 3,
        "goff_rule": 1,
-       "win_pct": 0.333,
+       "win_pct": 0.286,
        "halved": true,
        "reg_points": 1,
        "post_points": 0,
@@ -30143,6 +30217,21 @@
          "team": "SEA",
          "score": "21-13",
          "res": "DNP"
+        },
+        {
+         "wk": 12,
+         "type": "REG",
+         "opp": "SF",
+         "gid": "2026_12_SEA_SF",
+         "date": "2026-11-29",
+         "home": false,
+         "team": "SEA",
+         "score": "17-20",
+         "att": 27,
+         "opp_qb_id": "00-0036972",
+         "opp_qb": "Mac Jones",
+         "opp_att": 35,
+         "res": "L"
         }
        ]
       }
