@@ -3721,7 +3721,7 @@
    "winner": "TT13"
   }
  ],
- "generated_at": "2026-12-01T00:09+00:00",
+ "generated_at": "2026-12-02T09:07+00:00",
  "managers": [
   "Matt",
   "TT13"
@@ -28391,14 +28391,14 @@
         null
        ],
        "wins": 2,
-       "losses": 5,
+       "losses": 6,
        "ties": 0,
        "playoff_wins": 0,
        "sb_wins": 0,
        "byes": 0,
        "missed_games": 3,
        "goff_rule": 0,
-       "win_pct": 0.286,
+       "win_pct": 0.25,
        "halved": true,
        "reg_points": 1,
        "post_points": 0,
@@ -28542,6 +28542,21 @@
          "opp_qb_id": "00-0033106",
          "opp_qb": "Jared Goff",
          "opp_att": 28,
+         "res": "L"
+        },
+        {
+         "wk": 12,
+         "type": "REG",
+         "opp": "CAR",
+         "gid": "2026_12_CAR_TB",
+         "date": "2026-11-30",
+         "home": true,
+         "team": "TB",
+         "score": "20-38",
+         "att": 46,
+         "opp_qb_id": "00-0039150",
+         "opp_qb": "Bryce Young",
+         "opp_att": 29,
          "res": "L"
         }
        ]
