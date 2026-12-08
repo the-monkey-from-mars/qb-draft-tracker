@@ -3769,7 +3769,7 @@
    "winner": "Matt"
   }
  ],
- "generated_at": "2026-12-08T00:35+00:00",
+ "generated_at": "2026-12-08T22:27+00:00",
  "managers": [
   "Matt",
   "TT13"
@@ -30326,7 +30326,7 @@
         1,
         null
        ],
-       "wins": 2,
+       "wins": 3,
        "losses": 5,
        "ties": 0,
        "playoff_wins": 0,
@@ -30334,7 +30334,7 @@
        "byes": 0,
        "missed_games": 3,
        "goff_rule": 1,
-       "win_pct": 0.286,
+       "win_pct": 0.375,
        "halved": true,
        "reg_points": 1,
        "post_points": 0,
@@ -30497,6 +30497,21 @@
          "opp_qb": "Mac Jones",
          "opp_att": 35,
          "res": "L"
+        },
+        {
+         "wk": 13,
+         "type": "REG",
+         "opp": "DAL",
+         "gid": "2026_13_DAL_SEA",
+         "date": "2026-12-07",
+         "home": true,
+         "team": "SEA",
+         "score": "36-10",
+         "att": 14,
+         "opp_qb_id": "00-0033077",
+         "opp_qb": "Dak Prescott",
+         "opp_att": 24,
+         "res": "W"
         }
        ]
       }
