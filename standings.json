@@ -3769,7 +3769,7 @@
    "winner": "Matt"
   }
  ],
- "generated_at": "2026-12-08T22:27+00:00",
+ "generated_at": "2026-12-11T04:29+00:00",
  "managers": [
   "Matt",
   "TT13"
@@ -27291,8 +27291,8 @@
    "label": "2026-27",
    "stakes": "Jersey",
    "status": "in_progress",
-   "through_week": 13,
-   "pending_games": 0,
+   "through_week": 14,
+   "pending_games": 1,
    "bench": {
     "TT13": [
      "Deshaun Watson",
@@ -28331,6 +28331,16 @@
          "team": "NE",
          "score": "26-24",
          "res": "DNP"
+        },
+        {
+         "wk": 14,
+         "type": "REG",
+         "opp": "MIN",
+         "gid": "2026_14_MIN_NE",
+         "date": "2026-12-10",
+         "home": true,
+         "team": "NE",
+         "res": "pending"
         }
        ]
       },
