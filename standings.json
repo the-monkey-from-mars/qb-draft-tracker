@@ -3769,7 +3769,7 @@
    "winner": "Matt"
   }
  ],
- "generated_at": "2026-12-11T04:29+00:00",
+ "generated_at": "2026-12-12T04:19+00:00",
  "managers": [
   "Matt",
   "TT13"
@@ -27292,7 +27292,7 @@
    "stakes": "Jersey",
    "status": "in_progress",
    "through_week": 14,
-   "pending_games": 1,
+   "pending_games": 0,
    "bench": {
     "TT13": [
      "Deshaun Watson",
@@ -28147,7 +28147,7 @@
        "playoff_wins": 0,
        "sb_wins": 0,
        "byes": 0,
-       "missed_games": 2,
+       "missed_games": 3,
        "goff_rule": 1,
        "win_pct": 0.556,
        "halved": false,
@@ -28340,7 +28340,8 @@
          "date": "2026-12-10",
          "home": true,
          "team": "NE",
-         "res": "pending"
+         "score": "9-10",
+         "res": "DNP"
         }
        ]
       },
