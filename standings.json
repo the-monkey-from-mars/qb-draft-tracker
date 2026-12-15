@@ -3767,15 +3767,39 @@
    },
    "home": "Matt",
    "winner": "Matt"
+  },
+  {
+   "season": "2026",
+   "wk": 14,
+   "type": "REG",
+   "date": "2026-12-13",
+   "qbs": {
+    "Matt": "Josh Allen",
+    "TT13": "Jordan Love"
+   },
+   "ids": {
+    "Matt": "00-0034857",
+    "TT13": "00-0036264"
+   },
+   "teams": {
+    "Matt": "BUF",
+    "TT13": "GB"
+   },
+   "score": {
+    "Matt": 40,
+    "TT13": 37
+   },
+   "home": "TT13",
+   "winner": "Matt"
   }
  ],
- "generated_at": "2026-12-14T02:31+00:00",
+ "generated_at": "2026-12-15T08:45+00:00",
  "managers": [
   "Matt",
   "TT13"
  ],
  "lifetime_points": {
-  "Matt": 479,
+  "Matt": 480,
   "TT13": 458.5
  },
  "season_wins": {
@@ -27311,7 +27335,7 @@
    },
    "managers": {
     "Matt": {
-     "points": 56,
+     "points": 57,
      "roster": [
       {
        "name": "Matthew Stafford",
@@ -27542,7 +27566,7 @@
         1,
         null
        ],
-       "wins": 10,
+       "wins": 11,
        "losses": 2,
        "ties": 0,
        "playoff_wins": 0,
@@ -27550,11 +27574,11 @@
        "byes": 0,
        "missed_games": 0,
        "goff_rule": 0,
-       "win_pct": 0.833,
+       "win_pct": 0.846,
        "halved": false,
-       "reg_points": 10,
+       "reg_points": 11,
        "post_points": 0,
-       "points": 10,
+       "points": 11,
        "subbed_out_after": null,
        "subbed_in_week": null,
        "games": [
@@ -27737,6 +27761,21 @@
          "opp_qb": "Tommy DeVito",
          "opp_att": 25,
          "res": "L"
+        },
+        {
+         "wk": 14,
+         "type": "REG",
+         "opp": "GB",
+         "gid": "2026_14_BUF_GB",
+         "date": "2026-12-13",
+         "home": false,
+         "team": "BUF",
+         "score": "40-37",
+         "att": 34,
+         "opp_qb_id": "00-0036264",
+         "opp_qb": "Jordan Love",
+         "opp_att": 35,
+         "res": "W"
         }
        ]
       },
@@ -30304,14 +30343,14 @@
         null
        ],
        "wins": 7,
-       "losses": 5,
+       "losses": 6,
        "ties": 0,
        "playoff_wins": 0,
        "sb_wins": 0,
        "byes": 0,
        "missed_games": 0,
        "goff_rule": 0,
-       "win_pct": 0.583,
+       "win_pct": 0.538,
        "halved": false,
        "reg_points": 7,
        "post_points": 0,
@@ -30498,6 +30537,21 @@
          "opp_qb": "Spencer Rattler",
          "opp_att": 24,
          "res": "W"
+        },
+        {
+         "wk": 14,
+         "type": "REG",
+         "opp": "BUF",
+         "gid": "2026_14_BUF_GB",
+         "date": "2026-12-13",
+         "home": true,
+         "team": "GB",
+         "score": "37-40",
+         "att": 35,
+         "opp_qb_id": "00-0034857",
+         "opp_qb": "Josh Allen",
+         "opp_att": 34,
+         "res": "L"
         }
        ]
       },
