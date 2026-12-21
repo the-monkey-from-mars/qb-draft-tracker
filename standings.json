@@ -3841,14 +3841,14 @@
    "winner": "Matt"
   }
  ],
- "generated_at": "2026-12-20T16:13+00:00",
+ "generated_at": "2026-12-21T20:19+00:00",
  "managers": [
   "Matt",
   "TT13"
  ],
  "lifetime_points": {
-  "Matt": 482,
-  "TT13": 461.5
+  "Matt": 485,
+  "TT13": 462.5
  },
  "season_wins": {
   "Matt": 2,
@@ -27383,7 +27383,7 @@
    },
    "managers": {
     "Matt": {
-     "points": 59,
+     "points": 62,
      "roster": [
       {
        "name": "Matthew Stafford",
@@ -27393,7 +27393,7 @@
         1,
         null
        ],
-       "wins": 7,
+       "wins": 8,
        "losses": 6,
        "ties": 0,
        "playoff_wins": 0,
@@ -27401,11 +27401,11 @@
        "byes": 0,
        "missed_games": 0,
        "goff_rule": 0,
-       "win_pct": 0.538,
+       "win_pct": 0.571,
        "halved": false,
-       "reg_points": 7,
+       "reg_points": 8,
        "post_points": 0,
-       "points": 7,
+       "points": 8,
        "subbed_out_after": null,
        "subbed_in_week": null,
        "games": [
@@ -27603,6 +27603,21 @@
          "opp_qb": "Brock Purdy",
          "opp_att": 28,
          "res": "L"
+        },
+        {
+         "wk": 15,
+         "type": "REG",
+         "opp": "DAL",
+         "gid": "2026_15_DAL_LA",
+         "date": "2026-12-20",
+         "home": true,
+         "team": "LA",
+         "score": "30-23",
+         "att": 28,
+         "opp_qb_id": "00-0033077",
+         "opp_qb": "Dak Prescott",
+         "opp_att": 25,
+         "res": "W"
         }
        ]
       },
@@ -27850,7 +27865,7 @@
         1,
         null
        ],
-       "wins": 10,
+       "wins": 11,
        "losses": 3,
        "ties": 0,
        "playoff_wins": 0,
@@ -27858,11 +27873,11 @@
        "byes": 0,
        "missed_games": 0,
        "goff_rule": 0,
-       "win_pct": 0.769,
+       "win_pct": 0.786,
        "halved": false,
-       "reg_points": 10,
+       "reg_points": 11,
        "post_points": 0,
-       "points": 10,
+       "points": 11,
        "subbed_out_after": null,
        "subbed_in_week": null,
        "games": [
@@ -28059,6 +28074,21 @@
          "opp_qb_id": "00-0040676",
          "opp_qb": "Cam Ward",
          "opp_att": 40,
+         "res": "W"
+        },
+        {
+         "wk": 15,
+         "type": "REG",
+         "opp": "MIN",
+         "gid": "2026_15_DET_MIN",
+         "date": "2026-12-20",
+         "home": false,
+         "team": "DET",
+         "score": "27-24",
+         "att": 26,
+         "opp_qb_id": "00-0029604",
+         "opp_qb": "Kirk Cousins",
+         "opp_att": 44,
          "res": "W"
         }
        ]
@@ -28716,14 +28746,14 @@
         null
        ],
        "wins": 4,
-       "losses": 6,
+       "losses": 7,
        "ties": 0,
        "playoff_wins": 0,
        "sb_wins": 0,
        "byes": 0,
        "missed_games": 3,
        "goff_rule": 0,
-       "win_pct": 0.4,
+       "win_pct": 0.364,
        "halved": true,
        "reg_points": 2,
        "post_points": 0,
@@ -28913,6 +28943,21 @@
          "opp_qb": "Jacoby Brissett",
          "opp_att": 28,
          "res": "W"
+        },
+        {
+         "wk": 15,
+         "type": "REG",
+         "opp": "NO",
+         "gid": "2026_15_NO_TB",
+         "date": "2026-12-20",
+         "home": true,
+         "team": "TB",
+         "score": "20-32",
+         "att": 34,
+         "opp_qb_id": "00-0039376",
+         "opp_qb": "Spencer Rattler",
+         "opp_att": 35,
+         "res": "L"
         }
        ]
       },
@@ -28924,7 +28969,7 @@
         1,
         null
        ],
-       "wins": 10,
+       "wins": 11,
        "losses": 3,
        "ties": 0,
        "playoff_wins": 0,
@@ -28932,11 +28977,11 @@
        "byes": 0,
        "missed_games": 0,
        "goff_rule": 0,
-       "win_pct": 0.769,
+       "win_pct": 0.786,
        "halved": false,
-       "reg_points": 10,
+       "reg_points": 11,
        "post_points": 0,
-       "points": 10,
+       "points": 11,
        "subbed_out_after": null,
        "subbed_in_week": null,
        "games": [
@@ -29134,13 +29179,28 @@
          "opp_qb": "Geno Smith",
          "opp_att": 39,
          "res": "W"
+        },
+        {
+         "wk": 15,
+         "type": "REG",
+         "opp": "LV",
+         "gid": "2026_15_DEN_LV",
+         "date": "2026-12-20",
+         "home": false,
+         "team": "DEN",
+         "score": "31-30",
+         "att": 42,
+         "opp_qb_id": "00-0041562",
+         "opp_qb": "Fernando Mendoza",
+         "opp_att": 24,
+         "res": "W"
         }
        ]
       }
      ]
     },
     "TT13": {
-     "points": 45,
+     "points": 46,
      "roster": [
       {
        "name": "Patrick Mahomes",
@@ -29377,7 +29437,7 @@
        "playoff_wins": 0,
        "sb_wins": 0,
        "byes": 0,
-       "missed_games": 8,
+       "missed_games": 9,
        "goff_rule": 1,
        "win_pct": 0.75,
        "halved": false,
@@ -29552,6 +29612,17 @@
          "team": "BAL",
          "score": "32-33",
          "res": "DNP"
+        },
+        {
+         "wk": 15,
+         "type": "REG",
+         "opp": "PIT",
+         "gid": "2026_15_BAL_PIT",
+         "date": "2026-12-20",
+         "home": false,
+         "team": "BAL",
+         "score": "13-13",
+         "res": "DNP"
         }
        ]
       },
@@ -29564,14 +29635,14 @@
         null
        ],
        "wins": 9,
-       "losses": 4,
+       "losses": 5,
        "ties": 0,
        "playoff_wins": 0,
        "sb_wins": 0,
        "byes": 0,
        "missed_games": 0,
        "goff_rule": 0,
-       "win_pct": 0.692,
+       "win_pct": 0.643,
        "halved": false,
        "reg_points": 9,
        "post_points": 0,
@@ -29773,6 +29844,21 @@
          "opp_qb": "Patrick Mahomes",
          "opp_att": 34,
          "res": "W"
+        },
+        {
+         "wk": 15,
+         "type": "REG",
+         "opp": "CAR",
+         "gid": "2026_15_CIN_CAR",
+         "date": "2026-12-20",
+         "home": false,
+         "team": "CIN",
+         "score": "20-45",
+         "att": 37,
+         "opp_qb_id": "00-0039150",
+         "opp_qb": "Bryce Young",
+         "opp_att": 31,
+         "res": "L"
         }
        ]
       },
@@ -30241,14 +30327,14 @@
         null
        ],
        "wins": 5,
-       "losses": 8,
+       "losses": 9,
        "ties": 0,
        "playoff_wins": 0,
        "sb_wins": 0,
        "byes": 0,
        "missed_games": 0,
        "goff_rule": 0,
-       "win_pct": 0.385,
+       "win_pct": 0.357,
        "halved": true,
        "reg_points": 2,
        "post_points": 0,
@@ -30450,6 +30536,21 @@
          "opp_qb": "Jayden Daniels",
          "opp_att": 17,
          "res": "L"
+        },
+        {
+         "wk": 15,
+         "type": "REG",
+         "opp": "JAX",
+         "gid": "2026_15_JAX_HOU",
+         "date": "2026-12-20",
+         "home": true,
+         "team": "HOU",
+         "score": "10-16",
+         "att": 45,
+         "opp_qb_id": "00-0040234",
+         "opp_qb": "Quinn Ewers",
+         "opp_att": 23,
+         "res": "L"
         }
        ]
       },
@@ -30461,7 +30562,7 @@
         1,
         null
        ],
-       "wins": 7,
+       "wins": 8,
        "losses": 6,
        "ties": 0,
        "playoff_wins": 0,
@@ -30469,11 +30570,11 @@
        "byes": 0,
        "missed_games": 0,
        "goff_rule": 0,
-       "win_pct": 0.538,
+       "win_pct": 0.571,
        "halved": false,
-       "reg_points": 7,
+       "reg_points": 8,
        "post_points": 0,
-       "points": 7,
+       "points": 8,
        "subbed_out_after": null,
        "subbed_in_week": null,
        "games": [
@@ -30671,6 +30772,21 @@
          "opp_qb": "Josh Allen",
          "opp_att": 34,
          "res": "L"
+        },
+        {
+         "wk": 15,
+         "type": "REG",
+         "opp": "MIA",
+         "gid": "2026_15_MIA_GB",
+         "date": "2026-12-20",
+         "home": true,
+         "team": "GB",
+         "score": "28-7",
+         "att": 31,
+         "opp_qb_id": "00-0038128",
+         "opp_qb": "Malik Willis",
+         "opp_att": 15,
+         "res": "W"
         }
        ]
       },
