@@ -3841,14 +3841,14 @@
    "winner": "Matt"
   }
  ],
- "generated_at": "2026-12-22T18:01+00:00",
+ "generated_at": "2026-12-25T17:50+00:00",
  "managers": [
   "Matt",
   "TT13"
  ],
  "lifetime_points": {
   "Matt": 485,
-  "TT13": 462.5
+  "TT13": 463.5
  },
  "season_wins": {
   "Matt": 2,
@@ -27363,7 +27363,7 @@
    "label": "2026-27",
    "stakes": "Jersey",
    "status": "in_progress",
-   "through_week": 15,
+   "through_week": 16,
    "pending_games": 0,
    "bench": {
     "TT13": [
@@ -28562,7 +28562,7 @@
        "playoff_wins": 0,
        "sb_wins": 0,
        "byes": 0,
-       "missed_games": 9,
+       "missed_games": 10,
        "goff_rule": 0,
        "win_pct": 0.4,
        "halved": true,
@@ -28744,6 +28744,17 @@
          "home": true,
          "team": "PHI",
          "score": "17-25",
+         "res": "DNP"
+        },
+        {
+         "wk": 16,
+         "type": "REG",
+         "opp": "HOU",
+         "gid": "2026_16_HOU_PHI",
+         "date": "2026-12-24",
+         "home": true,
+         "team": "PHI",
+         "score": "13-17",
          "res": "DNP"
         }
        ]
@@ -29211,7 +29222,7 @@
      ]
     },
     "TT13": {
-     "points": 46,
+     "points": 47,
      "roster": [
       {
        "name": "Patrick Mahomes",
@@ -30352,7 +30363,7 @@
         1,
         null
        ],
-       "wins": 5,
+       "wins": 6,
        "losses": 9,
        "ties": 0,
        "playoff_wins": 0,
@@ -30360,11 +30371,11 @@
        "byes": 0,
        "missed_games": 0,
        "goff_rule": 0,
-       "win_pct": 0.357,
+       "win_pct": 0.4,
        "halved": true,
-       "reg_points": 2,
+       "reg_points": 3,
        "post_points": 0,
-       "points": 2,
+       "points": 3,
        "subbed_out_after": null,
        "subbed_in_week": null,
        "games": [
@@ -30577,6 +30588,21 @@
          "opp_qb": "Quinn Ewers",
          "opp_att": 23,
          "res": "L"
+        },
+        {
+         "wk": 16,
+         "type": "REG",
+         "opp": "PHI",
+         "gid": "2026_16_HOU_PHI",
+         "date": "2026-12-24",
+         "home": false,
+         "team": "HOU",
+         "score": "17-13",
+         "att": 28,
+         "opp_qb_id": "00-0038400",
+         "opp_qb": "Tanner McKee",
+         "opp_att": 26,
+         "res": "W"
         }
        ]
       },
