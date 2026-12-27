@@ -3865,14 +3865,14 @@
    "winner": "TT13"
   }
  ],
- "generated_at": "2026-12-26T16:53+00:00",
+ "generated_at": "2026-12-27T17:26+00:00",
  "managers": [
   "Matt",
   "TT13"
  ],
  "lifetime_points": {
   "Matt": 486,
-  "TT13": 465.5
+  "TT13": 466.5
  },
  "season_wins": {
   "Matt": 2,
@@ -29291,7 +29291,7 @@
      ]
     },
     "TT13": {
-     "points": 49,
+     "points": 50,
      "roster": [
       {
        "name": "Patrick Mahomes",
@@ -29740,7 +29740,7 @@
         1,
         null
        ],
-       "wins": 9,
+       "wins": 10,
        "losses": 5,
        "ties": 0,
        "playoff_wins": 0,
@@ -29748,11 +29748,11 @@
        "byes": 0,
        "missed_games": 0,
        "goff_rule": 0,
-       "win_pct": 0.643,
+       "win_pct": 0.667,
        "halved": false,
-       "reg_points": 9,
+       "reg_points": 10,
        "post_points": 0,
-       "points": 9,
+       "points": 10,
        "subbed_out_after": null,
        "subbed_in_week": null,
        "games": [
@@ -29965,6 +29965,21 @@
          "opp_qb": "Bryce Young",
          "opp_att": 31,
          "res": "L"
+        },
+        {
+         "wk": 16,
+         "type": "REG",
+         "opp": "IND",
+         "gid": "2026_16_CIN_IND",
+         "date": "2026-12-26",
+         "home": false,
+         "team": "CIN",
+         "score": "41-23",
+         "att": 23,
+         "opp_qb_id": "00-0039164",
+         "opp_qb": "Anthony Richardson",
+         "opp_att": 33,
+         "res": "W"
         }
        ]
       },
