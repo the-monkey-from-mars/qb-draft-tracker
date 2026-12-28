@@ -3863,16 +3863,40 @@
    },
    "home": "TT13",
    "winner": "TT13"
+  },
+  {
+   "season": "2026",
+   "wk": 16,
+   "type": "REG",
+   "date": "2026-12-27",
+   "qbs": {
+    "Matt": "Brock Purdy",
+    "TT13": "Patrick Mahomes"
+   },
+   "ids": {
+    "Matt": "00-0037834",
+    "TT13": "00-0033873"
+   },
+   "teams": {
+    "Matt": "SF",
+    "TT13": "KC"
+   },
+   "score": {
+    "Matt": 9,
+    "TT13": 20
+   },
+   "home": "TT13",
+   "winner": "TT13"
   }
  ],
- "generated_at": "2026-12-27T17:26+00:00",
+ "generated_at": "2026-12-28T21:34+00:00",
  "managers": [
   "Matt",
   "TT13"
  ],
  "lifetime_points": {
   "Matt": 486,
-  "TT13": 466.5
+  "TT13": 467.5
  },
  "season_wins": {
   "Matt": 2,
@@ -28156,14 +28180,14 @@
         null
        ],
        "wins": 12,
-       "losses": 1,
+       "losses": 2,
        "ties": 0,
        "playoff_wins": 0,
        "sb_wins": 0,
        "byes": 0,
        "missed_games": 1,
        "goff_rule": 0,
-       "win_pct": 0.923,
+       "win_pct": 0.857,
        "halved": false,
        "reg_points": 12,
        "post_points": 0,
@@ -28376,6 +28400,21 @@
          "opp_qb": "Justin Herbert",
          "opp_att": 45,
          "res": "W"
+        },
+        {
+         "wk": 16,
+         "type": "REG",
+         "opp": "KC",
+         "gid": "2026_16_SF_KC",
+         "date": "2026-12-27",
+         "home": false,
+         "team": "SF",
+         "score": "9-20",
+         "att": 33,
+         "opp_qb_id": "00-0033873",
+         "opp_qb": "Patrick Mahomes",
+         "opp_att": 35,
+         "res": "L"
         }
        ]
       },
@@ -28393,7 +28432,7 @@
        "playoff_wins": 0,
        "sb_wins": 0,
        "byes": 0,
-       "missed_games": 4,
+       "missed_games": 5,
        "goff_rule": 1,
        "win_pct": 0.556,
        "halved": false,
@@ -28598,6 +28637,17 @@
          "home": false,
          "team": "NE",
          "score": "23-20",
+         "res": "DNP"
+        },
+        {
+         "wk": 16,
+         "type": "REG",
+         "opp": "NYJ",
+         "gid": "2026_16_NE_NYJ",
+         "date": "2026-12-27",
+         "home": false,
+         "team": "NE",
+         "score": "0-34",
          "res": "DNP"
         }
        ]
@@ -28821,7 +28871,7 @@
         1,
         null
        ],
-       "wins": 4,
+       "wins": 5,
        "losses": 7,
        "ties": 0,
        "playoff_wins": 0,
@@ -28829,7 +28879,7 @@
        "byes": 0,
        "missed_games": 3,
        "goff_rule": 0,
-       "win_pct": 0.364,
+       "win_pct": 0.417,
        "halved": true,
        "reg_points": 2,
        "post_points": 0,
@@ -29034,6 +29084,21 @@
          "opp_qb": "Spencer Rattler",
          "opp_att": 35,
          "res": "L"
+        },
+        {
+         "wk": 16,
+         "type": "REG",
+         "opp": "ATL",
+         "gid": "2026_16_TB_ATL",
+         "date": "2026-12-27",
+         "home": false,
+         "team": "TB",
+         "score": "26-9",
+         "att": 30,
+         "opp_qb_id": "00-0035710",
+         "opp_qb": "Daniel Jones",
+         "opp_att": 31,
+         "res": "W"
         }
        ]
       },
@@ -29291,7 +29356,7 @@
      ]
     },
     "TT13": {
-     "points": 50,
+     "points": 51,
      "roster": [
       {
        "name": "Patrick Mahomes",
@@ -29301,7 +29366,7 @@
         1,
         null
        ],
-       "wins": 9,
+       "wins": 10,
        "losses": 5,
        "ties": 0,
        "playoff_wins": 0,
@@ -29309,11 +29374,11 @@
        "byes": 0,
        "missed_games": 0,
        "goff_rule": 0,
-       "win_pct": 0.643,
+       "win_pct": 0.667,
        "halved": false,
-       "reg_points": 9,
+       "reg_points": 10,
        "post_points": 0,
-       "points": 9,
+       "points": 10,
        "subbed_out_after": null,
        "subbed_in_week": null,
        "games": [
@@ -29526,6 +29591,21 @@
          "opp_qb": "Tommy DeVito",
          "opp_att": 36,
          "res": "L"
+        },
+        {
+         "wk": 16,
+         "type": "REG",
+         "opp": "SF",
+         "gid": "2026_16_SF_KC",
+         "date": "2026-12-27",
+         "home": true,
+         "team": "KC",
+         "score": "20-9",
+         "att": 35,
+         "opp_qb_id": "00-0037834",
+         "opp_qb": "Brock Purdy",
+         "opp_att": 33,
+         "res": "W"
         }
        ]
       },
@@ -29543,7 +29623,7 @@
        "playoff_wins": 0,
        "sb_wins": 0,
        "byes": 0,
-       "missed_games": 9,
+       "missed_games": 10,
        "goff_rule": 1,
        "win_pct": 0.75,
        "halved": false,
@@ -29728,6 +29808,17 @@
          "home": false,
          "team": "BAL",
          "score": "13-13",
+         "res": "DNP"
+        },
+        {
+         "wk": 16,
+         "type": "REG",
+         "opp": "CLE",
+         "gid": "2026_16_CLE_BAL",
+         "date": "2026-12-27",
+         "home": true,
+         "team": "BAL",
+         "score": "23-20",
          "res": "DNP"
         }
        ]
@@ -30230,7 +30321,7 @@
         1,
         null
        ],
-       "wins": 2,
+       "wins": 3,
        "losses": 11,
        "ties": 0,
        "playoff_wins": 0,
@@ -30238,7 +30329,7 @@
        "byes": 0,
        "missed_games": 1,
        "goff_rule": 0,
-       "win_pct": 0.154,
+       "win_pct": 0.214,
        "halved": true,
        "reg_points": 1,
        "post_points": 0,
@@ -30451,6 +30542,21 @@
          "opp_qb": "Brock Purdy",
          "opp_att": 33,
          "res": "L"
+        },
+        {
+         "wk": 16,
+         "type": "REG",
+         "opp": "MIA",
+         "gid": "2026_16_LAC_MIA",
+         "date": "2026-12-27",
+         "home": false,
+         "team": "LAC",
+         "score": "22-20",
+         "att": 31,
+         "opp_qb_id": "00-0038128",
+         "opp_qb": "Malik Willis",
+         "opp_att": 30,
+         "res": "W"
         }
        ]
       },
