@@ -3889,13 +3889,13 @@
    "winner": "TT13"
   }
  ],
- "generated_at": "2026-12-28T21:34+00:00",
+ "generated_at": "2026-12-29T18:55+00:00",
  "managers": [
   "Matt",
   "TT13"
  ],
  "lifetime_points": {
-  "Matt": 486,
+  "Matt": 487,
   "TT13": 467.5
  },
  "season_wins": {
@@ -27431,7 +27431,7 @@
    },
    "managers": {
     "Matt": {
-     "points": 63,
+     "points": 64,
      "roster": [
       {
        "name": "Matthew Stafford",
@@ -27943,7 +27943,7 @@
         1,
         null
        ],
-       "wins": 11,
+       "wins": 12,
        "losses": 3,
        "ties": 0,
        "playoff_wins": 0,
@@ -27951,11 +27951,11 @@
        "byes": 0,
        "missed_games": 0,
        "goff_rule": 0,
-       "win_pct": 0.786,
+       "win_pct": 0.8,
        "halved": false,
-       "reg_points": 11,
+       "reg_points": 12,
        "post_points": 0,
-       "points": 11,
+       "points": 12,
        "subbed_out_after": null,
        "subbed_in_week": null,
        "games": [
@@ -28167,6 +28167,21 @@
          "opp_qb_id": "00-0029604",
          "opp_qb": "Kirk Cousins",
          "opp_att": 44,
+         "res": "W"
+        },
+        {
+         "wk": 16,
+         "type": "REG",
+         "opp": "NYG",
+         "gid": "2026_16_NYG_DET",
+         "date": "2026-12-28",
+         "home": true,
+         "team": "DET",
+         "score": "17-10",
+         "att": 32,
+         "opp_qb_id": "00-0039923",
+         "opp_qb": "J.J. McCarthy",
+         "opp_att": 29,
          "res": "W"
         }
        ]
