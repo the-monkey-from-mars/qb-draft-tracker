@@ -3889,14 +3889,14 @@
    "winner": "TT13"
   }
  ],
- "generated_at": "2026-12-29T18:55+00:00",
+ "generated_at": "2027-01-01T18:55+00:00",
  "managers": [
   "Matt",
   "TT13"
  ],
  "lifetime_points": {
   "Matt": 487,
-  "TT13": 467.5
+  "TT13": 468.5
  },
  "season_wins": {
   "Matt": 2,
@@ -27411,7 +27411,7 @@
    "label": "2026-27",
    "stakes": "Jersey",
    "status": "in_progress",
-   "through_week": 16,
+   "through_week": 17,
    "pending_games": 0,
    "bench": {
     "TT13": [
@@ -29371,7 +29371,7 @@
      ]
     },
     "TT13": {
-     "points": 51,
+     "points": 52,
      "roster": [
       {
        "name": "Patrick Mahomes",
@@ -29638,7 +29638,7 @@
        "playoff_wins": 0,
        "sb_wins": 0,
        "byes": 0,
-       "missed_games": 10,
+       "missed_games": 11,
        "goff_rule": 1,
        "win_pct": 0.75,
        "halved": false,
@@ -29835,6 +29835,17 @@
          "team": "BAL",
          "score": "23-20",
          "res": "DNP"
+        },
+        {
+         "wk": 17,
+         "type": "REG",
+         "opp": "CIN",
+         "gid": "2026_17_BAL_CIN",
+         "date": "2026-12-31",
+         "home": false,
+         "team": "BAL",
+         "score": "30-37",
+         "res": "DNP"
         }
        ]
       },
@@ -29846,7 +29857,7 @@
         1,
         null
        ],
-       "wins": 10,
+       "wins": 11,
        "losses": 5,
        "ties": 0,
        "playoff_wins": 0,
@@ -29854,11 +29865,11 @@
        "byes": 0,
        "missed_games": 0,
        "goff_rule": 0,
-       "win_pct": 0.667,
+       "win_pct": 0.688,
        "halved": false,
-       "reg_points": 10,
+       "reg_points": 11,
        "post_points": 0,
-       "points": 10,
+       "points": 11,
        "subbed_out_after": null,
        "subbed_in_week": null,
        "games": [
@@ -30085,6 +30096,21 @@
          "opp_qb_id": "00-0039164",
          "opp_qb": "Anthony Richardson",
          "opp_att": 33,
+         "res": "W"
+        },
+        {
+         "wk": 17,
+         "type": "REG",
+         "opp": "BAL",
+         "gid": "2026_17_BAL_CIN",
+         "date": "2026-12-31",
+         "home": true,
+         "team": "CIN",
+         "score": "37-30",
+         "att": 59,
+         "opp_qb_id": "00-0033119",
+         "opp_qb": "Jacoby Brissett",
+         "opp_att": 31,
          "res": "W"
         }
        ]
